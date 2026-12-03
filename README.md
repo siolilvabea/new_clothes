@@ -46,7 +46,7 @@ O desenvolvimento visual seguiu etapas de **Briefing**, **Pesquisa de Referênci
 ```text
 newclothes/
 ├── img/                # Imagens dos banners, produtos e ícones
-├── home.html           # Página inicial (categorias)
+├── index.html          # Página inicial (categorias)
 ├── produtos.html       # Catálogo de camisetas (página 1)
 ├── produtos2.html      # Catálogo de camisetas (página 2)
 ├── quem-somos.html     # Sobre a marca e formulário de contato
